@@ -1,6 +1,6 @@
 # Oment CLI 下载
 
-**[下载 Windows x64 安装包（402 MB）](https://github.com/bluefield8964/omentCli-downloads/releases/download/oment-preview5/omentCli-windows-x64.exe)**
+**[下载 Windows x64 安装包（402 MB）](https://github.com/bluefield8964/omentCli-downloads/releases/download/oment-preview5/Oment-1.2.0-beta.5-image-fix-windows-x64.exe)**
 
 文件名为 `omentCli-windows-x64.exe`，无需登录 GitHub 即可下载。
 
